@@ -10,7 +10,9 @@ https://www.examulator.com/er/output/tables/quiz.html
 Tim Hunt is the Moodle quiz maintainer, but if you have a question you think he might be able answer, ask it as a general question in the forums and read through his previous postings first. There are very few imaginable questions about Moodle question types and quizzing he has not answered already.
 
 ### General advice
-Create phpunit tests. Apart from testing changes to your code it will document the expected behaviour, both for the future you and other developers
+Create phpunit tests. Apart from testing changes to your code it will document the expected behaviour, both for the future you and other developers. 
+Include some example questions in xml format. XML format will preserve all content so it makes it easy to test the inclusion of images etc.
+https://docs.moodle.org/en/Export_questions
 
 ### Things to check/test
 Check your question will work if there is more than one per page. 
