@@ -1,8 +1,11 @@
 When making a new question type you will need to understand how the Moodle Question Engine works. This page (and particularly the diagram) may help
 https://docs.moodle.org/dev/Question_Engine_2:Design
 
-Here is my diagram of the quiz tables
-http://www.examulator.com/er/components/quiz.html
+Here is my diagram of the quiz tables from Moodle 3.5
+https://www.examulator.com/er/3.5/components/quiz.html
+And you can explore more recent version with additional detail starting here
+https://www.examulator.com/er/output/tables/quiz.html
+(Note the link to the ER diagrams at the top)
 
 Tim Hunt is the Moodle quiz maintainer, but if you have a question you think he might be able answer, ask it as a general question in the forums and read through his previous postings first. There are very few imaginable questions about Moodle question types and quizzing he has not answered already.
 
