@@ -16,6 +16,8 @@ https://docs.moodle.org/en/Export_questions
 
 ### Things to check/test
 Check your question will work if there is more than one per page. 
-Check if it works with other question engine based activities, e.g. StudentQuiz.]
+Check if it works with other question engine based activities, e.g. StudentQuiz.
 https://moodle.org/plugins/mod_studentquiz
+Does it work with the Mobile app?
+
 
