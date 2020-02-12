@@ -21,3 +21,6 @@ https://moodle.org/plugins/mod_studentquiz
 Does it work with the Mobile app?
 Does it work with core themes and popular 3rd party themes
 Does it work with the most popular web browsers?
+If the question type processes text will it work with non ascii (e.g. Cyrillic)
+Does backup/restore work as expected.
+Are images saved and restored on backup (e.g. in text areas)
