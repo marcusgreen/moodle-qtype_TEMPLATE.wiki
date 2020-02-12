@@ -15,12 +15,13 @@ Include some example questions in xml format. XML format will preserve all conte
 https://docs.moodle.org/en/Export_questions
 
 ### Things to check/test
-Check your question will work if there is more than one per page. 
-Check if it works with other question engine based activities, e.g. StudentQuiz.
-https://moodle.org/plugins/mod_studentquiz
-Does it work with the Mobile app?
-Does it work with core themes and popular 3rd party themes
-Does it work with the most popular web browsers?
-If the question type processes text will it work with non ascii (e.g. Cyrillic)
-Does backup/restore work as expected.
-Are images saved and restored on backup (e.g. in text areas)
+
+* Check your question will work if there is more than one per page. 
+* Check if it works with other question engine based activities, e.g. StudentQuiz. https://moodle.org/plugins/mod_studentquiz
+
+* Does it work with the Mobile app?
+* Does it work with core themes and popular 3rd party themes
+* Does it work with the most popular web browsers?
+* If the question type processes text will it work with non ascii (e.g. Cyrillic)
+* Does backup/restore work as expected.
+* Are images saved and restored on backup (e.g. in text areas)
