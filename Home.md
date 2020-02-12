@@ -19,5 +19,5 @@ Check your question will work if there is more than one per page.
 Check if it works with other question engine based activities, e.g. StudentQuiz.
 https://moodle.org/plugins/mod_studentquiz
 Does it work with the Mobile app?
-
-
+Does it work with core themes and popular 3rd party themes
+Does it work with the most popular web browsers?
