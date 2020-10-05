@@ -8,11 +8,10 @@ https://docs.moodle.org/dev/Question_types
 Here is my diagram of the quiz tables from Moodle 3.5
 https://www.examulator.com/er/3.5/components/quiz.html
 
-This is from Moodle 3.8 but the underlying structure has not changed significantly between those two.
-https://examulator.com/er/3.8/question_bank/
-
 And you can explore more recent version with additional detail starting here
 https://www.examulator.com/er/output/tables/quiz.html
+https://examulator.com/er/3.8/question_bank/
+
 (Note the link to the ER diagrams at the top)
 
 Tim Hunt is the Moodle quiz maintainer, but if you have a question you think he might be able answer, ask it as a general question in the forums and read through his previous postings first. There are very few imaginable questions about Moodle question types and quizzing he has not answered already.
